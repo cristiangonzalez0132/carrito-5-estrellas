@@ -1,0 +1,27 @@
+body {
+  background-image: url("img/fondo-difuminado.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: 'Montserrat', Arial, sans-serif;
+  color: #f5f5f5;
+  line-height: 1.5;
+}
+
+h2 {
+  color: $color-amarillo;
+  font-size: 1.9rem;
+  text-shadow: 0 0 10px black;
+}
+
+h3 {
+  color: $color-rojo;
+}
+
+h4 {
+  color: $color-dorado;
+}
+
+section {
+  margin-bottom: 35px;
+}

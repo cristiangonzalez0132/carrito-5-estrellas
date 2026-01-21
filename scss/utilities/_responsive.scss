@@ -1,0 +1,15 @@
+@media (min-width: 768px) {
+  .titulo-con-logo {
+    flex-direction: row;
+  }
+}
+
+@media (max-width: 500px) {
+  .titulo-con-logo h1 {
+    font-size: 1.6rem;
+  }
+
+  .img-index {
+    max-width: 200px;
+  }
+}

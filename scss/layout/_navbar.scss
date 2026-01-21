@@ -1,0 +1,22 @@
+.navbar {
+  background-color: $fondo-navbar !important;
+  border: $borde;
+  border-radius: $radio;
+  backdrop-filter: $blur;
+
+  .nav-link {
+    color: $color-dorado !important;
+    font-weight: bold;
+    font-size: 1.1rem;
+    transition: $transicion;
+
+    &:hover {
+      color: white !important;
+    }
+
+    &.active {
+      color: white !important;
+      text-shadow: 0 0 10px gold;
+    }
+  }
+}

@@ -1,0 +1,36 @@
+.contenedor-titulo {
+  @include flex-center;
+  padding: 20px 10px;
+}
+
+.titulo-con-logo {
+  @include flex-center;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px 28px;
+  background: $fondo-oscuro;
+  border: $borde;
+  border-radius: $radio;
+  backdrop-filter: $blur;
+  animation: aparecer 0.8s ease;
+
+  h1 {
+    color: $color-dorado;
+    font-size: 2.2rem;
+    text-shadow: 0 0 10px black;
+    text-align: center;
+
+    &::after {
+      content: "⭐⭐⭐⭐⭐";
+      display: block;
+      font-size: 22px;
+      margin-top: 6px;
+    }
+  }
+}
+
+.logo {
+  width: 90px;
+  border-radius: 10px;
+  border: $borde;
+}

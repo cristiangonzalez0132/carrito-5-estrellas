@@ -1,0 +1,12 @@
+.img-index {
+  max-width: 280px;
+  margin: auto;
+  display: block;
+  border-radius: 12px;
+  border: $borde;
+  transition: $transicion;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}

@@ -1,0 +1,18 @@
+%btn-base {
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 10px 18px;
+  border: none;
+  transition: $transicion;
+}
+
+.btn {
+  @extend %btn-base;
+  background-color: $color-dorado !important;
+  color: black !important;
+
+  &:hover {
+    background-color: $color-dorado-claro !important;
+    transform: scale(1.08);
+  }
+}
